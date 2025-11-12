@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <a href="{{ url_for ( 'page', color='red') }}">Red</a>
+    <br>
+    <a href="{{ url_for ( 'page', color='green') }}">Green</a>
+    <br>
+    <a href="{{ url_for ( 'page', color='blue') }}">Blue</a>
+{% endblock %}
